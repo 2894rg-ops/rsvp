@@ -1,11 +1,12 @@
 # Replaces the RSVP form with the illustration-only page once RSVPs close
-# (00:05 India time on 1 December 2026 = 18:35 UTC on 30 November).
+# (00:05 India time on 11 December 2026 = 18:35 UTC on 10 December; the other cards closed
+# on 30 November and stay closed in the page itself).
 # No third-party actions: it only uses the gh CLI that comes with the runner.
 name: Close RSVP
 
 on:
   schedule:
-    - cron: '35 18 30 11 *'
+    - cron: '35 18 10 12 *'
   workflow_dispatch:
 
 permissions:
